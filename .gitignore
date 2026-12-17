@@ -1,0 +1,11 @@
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.log
+kubeconfig*
+secrets/
+private/
+__pycache__/
+*.pyc
